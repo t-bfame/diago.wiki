@@ -16,5 +16,5 @@ Diago is a Performance Testing Framework, designed to run on Kubernetes. It inte
 
 - **Expandable**: Diago's worker use gRPC for communication and are designed to be completely decoupled from the Leader. This allows users to write their own workers for custom load tests, which use the gRPC protobufs in https://github.com/t-bfame/diago-idl. 
 
-## Architecture
+## Architecture (Armanit)
 
