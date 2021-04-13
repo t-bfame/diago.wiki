@@ -2,7 +2,7 @@
 
 ## 1. Visit the Diago UI
 
-Diago should be running in a Kubernetes cluster in the cloud. It serves a web app on port 30007, so open <TODO: insert URL> in your browser. The page you see should look like this:
+Diago should be running in a Kubernetes cluster in the cloud. It exposes a web app at the public facing URL of your Diago instance. The page you see should look like this:
 
 [[images/home.png]]
 
