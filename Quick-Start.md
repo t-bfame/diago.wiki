@@ -1,5 +1,3 @@
-# Quick Start
-
 > This page assumes you have installed Diago and have a grounding in the basic terminology. Please read up on [how to setup Diago](https://github.com/t-bfame/diago/wiki/Installation) and [core concepts](https://github.com/t-bfame/diago/wiki/Core-Concepts) if you haven't already.
 
 ## 1. Visit the Diago UI
@@ -35,4 +33,4 @@ After the test instance is complete, this page will also render aggregated data,
 
 ## Using the REST API
 
-Alternatively, you can reproduce the above steps using Diago's web endpoints. Please see the [API documentation](https://github.com/t-bfame/diago/wiki/API-Docs).
+Alternatively, you can reproduce the above steps using Diago's web endpoints. Please see the [API documentation](https://github.com/t-bfame/diago/wiki/API-Docs). You will need to send requests for creating a test template, starting a test instance, and getting results of a test instance.
