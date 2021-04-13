@@ -5,7 +5,7 @@
 
 * **Job**: A single load-test task to be executed. User creates a job by specifying a worker group, frequency, duration, HTTP URL and payload.  
 
-* **Test Instance**: An instance created from a test template, including all the jobs and chaos specified. User can start a test instance and view its result metrics.
+* **Test Instance**: An instance created from a test template, including all the jobs and chaos specified. User can start a test instance and view its result and metrics.
 
 * **Test Schedule**: A test schedule specifies a recurring run of a test template using cron notation. 
 
