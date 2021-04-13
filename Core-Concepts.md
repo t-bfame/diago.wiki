@@ -1,9 +1,9 @@
-TODO: Bill
+# This page provides descriptions of several commonly used terms in Diago. 
 
-Put information about the fields of Test Templates, Test Instance, Chaos Simulation, anything else
+* **Test Template**: The configuration of the test that user wants to perform. A test template consists of one or more jobs.
 
-* Test Template:
+* Test Instance: An instance created from a test template, including all the jobs and chaos specified 
 
-* Test Instance:
+* Test Schedule:
 
 * Chaos Simulation: 
