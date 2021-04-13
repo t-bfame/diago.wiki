@@ -1,4 +1,5 @@
-### This page provides descriptions of several commonly used terms in Diago. 
+> This page provides descriptions of several commonly used terms in Diago. 
+
 
 * **Test Template**: The configuration of the test that user wants to perform. A test template consists of one or more jobs.
 
