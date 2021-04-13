@@ -34,7 +34,7 @@ message Register {
 
 `group` is the worker-group that the worker belongs to. When creating a test template, engineers can specify the worker-group they want to use in order for Diago to schedule the correct custom workers that are fitting for their use case.
 
-`instance` is TODO
+`instance` is the unique name assigned to the worker; it's important for the leader to know who it is sending work to
 
 `frequency` is the overall capacity of the worker and describes a cap on the amount of resources it can use. The scheduler in the leader uses the resource limit metadata from workers to dynamically scale the cluster to meet the objectives specified by tests (e.g.: 50 requests / second).
 
@@ -51,7 +51,7 @@ DIAGO_LEADER_HOST // the hostname of the Diago leader
 DIAGO_LEADER_PORT // the port of the Diago leader
 DIAGO_WORKER_GROUP_INSTANCE_CAPACITY // the maximum resource limits of the worker
 DIAGO_WORKER_GROUP // the worker group this worker belongs to
-DIAGO_WORKER_GROUP_INSTANCE // TODO
+DIAGO_WORKER_GROUP_INSTANCE // the unique name of the worker
 ALLOWED_INACTIVITY_PERIOD_SECONDS // the grace period before the worker is shutdown due to inactivity
 ```
 
