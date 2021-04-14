@@ -49,5 +49,9 @@ namespace: diago
 ```
 kubectl apply -k .
 ```
+- Configmap changes don't trigger an update, therefore you can delete the diago pod to for the environment variables to take effect:
+```
+kubectl delete po -n diago diago-0
+```
 
 
