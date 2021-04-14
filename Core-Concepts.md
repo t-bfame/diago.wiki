@@ -9,4 +9,4 @@
 
 * **Test Schedule**: A test schedule specifies a recurring run schedule of a test template using Cron notation. 
 
-* **Chaos Simulation**: User also has the option of performing chaos simulation when creating a test template. A chaos instance created from the chaos config simulates a disaster scenario which deletes current pods. 
+* **Chaos Simulation**: User also has the option of performing chaos simulation when creating a test template. A chaos instance created from the chaos config simulates a disaster scenario which deletes current pods under load. 
