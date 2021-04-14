@@ -7,6 +7,6 @@
 
 * **Test Instance**: An instance created from a test template, including all the jobs and chaos specified. User can start a test instance and view its result and metrics.
 
-* **Test Schedule**: A test schedule specifies a recurring run schedule of a test template using cron notation. 
+* **Test Schedule**: A test schedule specifies a recurring run schedule of a test template using Cron notation. 
 
-* **Chaos Simulation**: 
+* **Chaos Simulation**: User also has the option of performing chaos simulation when creating a test template. A chaos instance created from the chaos config simulates a disaster scenario which deletes current pods. 
