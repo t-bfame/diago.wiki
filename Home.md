@@ -1,1 +1,1 @@
-Welcome to the diago wiki!
+For Diago usage documentation, see 
