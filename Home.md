@@ -6,7 +6,7 @@ Welcome to the Diago Wiki. Documentation currently exists for the following topi
 
 * [Core Concepts](wiki/Core-Concepts)
 
-* [Installation](wiki/Installations)
+* [Installation](wiki/Installation)
 
 * [Quick Start](wiki/Quick-Start)
 
