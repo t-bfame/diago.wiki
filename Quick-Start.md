@@ -10,7 +10,7 @@ The is the home page. It should be empty because you have not run any load tests
 
 ## 2. Create a Test Template
 
-Click on the "Create Test Template" button on the top right corner. You arrive at a page that lets you create a test template. Fill out the form according to the screenshot below (assuming you have a worker group called "test-worker"):
+Click on the "Create Test Template" button on the top right corner. You arrive at a page that lets you create a test template. Fill out the form according to the screenshot below (assuming you have a worker group called "default-worker"):
 
 [[images/create-test-template-google.png]]
 
