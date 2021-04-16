@@ -17,6 +17,7 @@ kubectl port-forward -n diago svc/diago 3000:80
 ```
 You can also override the service configurations by changing the service type to `LoadBalancer` or `NodePort` using [kustomize](https://kubectl.docs.kubernetes.io/guides/config_management/).
 
+> Congratulations, you now have Diago set up! Please visit the [Quick Start Guide](https://github.com/t-bfame/diago/wiki/Quick-Start) for details about how to run tests.
 
 ## Enabling the Grafana UI Integration (Optional)
 The Grafana UI integration is disabled by default. In order to enable it, you need to:
@@ -53,5 +54,4 @@ kubectl apply -k .
 ```
 kubectl delete po -n diago diago-0
 ```
-
 
