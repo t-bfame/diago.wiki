@@ -1,3 +1,3 @@
 TODO: Armanit
 
-* User who tested out Diago mentioned he wanted the ability to give the test a "bash" script to run instead of simple curls
+* Multiple users who tested out Diago mentioned they wanted the ability to give the test a bash script to run
