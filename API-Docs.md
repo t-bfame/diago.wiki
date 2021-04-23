@@ -29,7 +29,7 @@ A Chaos object has the following parameters:
 | :-------- | :----- | :--- |
 | Namespace | string | The k8s namespace from which to delete pods |
 | Selectors | object | Pods marked for deletion must match these label selectors |
-| Timeout   | int    | The length of time the deleted pods should be down, in seconds |
+| Timeout   | int    | Pods are deleted after this amount of time, in seconds |
 | Count     | int    | The number of pods to delete |
 
 Code sample
