@@ -4,3 +4,4 @@
   * Adding authentication to the API endpoints
 * Optimize worker metrics reporting to make it more scalable
 * Make metrics aggregation more flexible (the Diago leader is hardcoded to process only Vegeta metrics)
+* Persist response data from services under test
