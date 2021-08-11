@@ -1,5 +1,46 @@
 Control of Diago Leader is done through a REST API. Data is sent and received as JSON. Currently, the following operations are supported:
 
+### Register a New User
+```
+POST /api/user
+```
+| Name   | Type             | In   | Description     |
+| :----- | :--------------- | :--- | :-- |
+| Username   | string       | body | The desired username |
+| Password   | string       | body | The desired password |
+
+#### Response
+```
+{
+    "payload": {
+        "token": "some_token"
+    },
+    "success": true
+}
+```
+
+### Login
+```
+POST /api/login
+```
+| Name   | Type             | In   | Description     |
+| :----- | :--------------- | :--- | :-- |
+| Username   | string       | body | The username of the user |
+| Password   | string       | body | The password of the user |
+
+#### Response
+```
+{
+    "payload": {
+        "token": "some_token"
+    },
+    "success": true
+}
+```
+
+### Authorization
+All following requests must contain an `Authorization` header, with the value being a token received from either the register or login endpoints above. 
+
 ### Create a Test Template
 ```
 POST /api/tests
